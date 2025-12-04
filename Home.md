@@ -4,38 +4,32 @@
 <p>A comprehensive wiki-style reference guide covering <strong>Digital Forensics (DF)</strong>, <strong>Cyber Forensics (CF)</strong>, and essential cybersecurity concepts with detailed explanations, examples, and practical applications.</p>
 <h2>📋 Table of Contents</h2>
 <ul>
-# 🔍 Digital Forensics & Cybersecurity Wiki
-
-A comprehensive wiki-style reference guide covering **Digital Forensics (DF)**, **Cyber Forensics (CF)**, and essential cybersecurity concepts with detailed explanations, examples, and practical applications.
-
-## 📋 Table of Contents
-
-* [📘 Basic Concepts](#-basic-concepts)
-* [🔗 Chain of Custody (CoC)](#-chain-of-custody-coc)
-* [🛡️ Security vs Privacy](#️-security-vs-privacy)
-* [🎭 Threat Types & Attack Vectors](#-threat-types--attack-vectors)
-* [🛠️ Forensics Tools & Techniques](#️-forensics-tools--techniques)
-* [🦠 Malware Analysis](#-malware-analysis)
-* [💾 Data Acquisition](#-data-acquisition)
-* [🔄 Forensic Lifecycle](#-forensic-lifecycle)
-* [🚨 STRIDE Framework](#-stride-framework)
-* [🧰 Essential Tools List](#-essential-tools-list)
-* [🖥️ Windows Security & Authentication](#️-windows-security--authentication)
-* [🕵️ Anti-Forensics Techniques](#️-anti-forensics-techniques)
-* [📧 Email Headers](#-email-headers)
-* [💾 Linux File Systems](#-linux-file-systems)
-* [🗂️ Windows Registry & Forensics Artifacts](#️-windows-registry--forensics-artifacts)
-* [💻 CMD vs PowerShell](#-cmd-vs-powershell)
-* [📊 Windows Activity Monitoring](#-windows-activity-monitoring)
-* [💻 System Internals & Memory Concepts](#-system-internals--memory-concepts)
-* [🐍 Lua Programming Language](#-lua-programming-language)
-* [🔧 Advanced Attack Tools](#-advanced-attack-tools)
-* [📱 Mobile Forensics](#-mobile-forensics)
-* [🌐 Network Forensics](#-network-forensics)
-* [🏢 Enterprise Security](#-enterprise-security)
-* [🎯 SOC Operations](#-soc-operations)
-* [🔍 DFIR Interview Preparation](#-dfir-interview-preparation)
-* [📚 Additional Resources](#-additional-resources)
+<li><a href="#basic-concepts">📘 Basic Concepts</a></li>
+<li><a href="#chain-of-custody-coc">🔗 Chain of Custody (CoC)</a></li>
+<li><a href="#security-vs-privacy">🛡️ Security vs Privacy</a></li>
+<li><a href="#threat-types--attack-vectors">🎭 Threat Types & Attack Vectors</a></li>
+<li><a href="#forensics-tools--techniques">🛠️ Forensics Tools & Techniques</a></li>
+<li><a href="#malware-analysis">🦠 Malware Analysis</a></li>
+<li><a href="#data-acquisition">💾 Data Acquisition</a></li>
+<li><a href="#forensic-lifecycle">🔄 Forensic Lifecycle</a></li>
+<li><a href="#stride-framework">🚨 STRIDE Framework</a></li>
+<li><a href="#essential-tools-list">🧰 Essential Tools List</a></li>
+<li><a href="#windows-security--authentication">🖥️ Windows Security & Authentication</a></li>
+<li><a href="#anti-forensics-techniques">🕵️ Anti-Forensics Techniques</a></li>
+<li><a href="#email-headers">📧 Email Headers</a></li>
+<li><a href="#linux-file-systems">💾 Linux File Systems</a></li>
+<li><a href="#windows-registry--forensics-artifacts">🗂️ Windows Registry & Forensics Artifacts</a></li>
+<li><a href="#cmd-vs-powershell">💻 CMD vs PowerShell</a></li>
+<li><a href="#windows-activity-monitoring">📊 Windows Activity Monitoring</a></li>
+<li><a href="#system-internals--memory-concepts">💻 System Internals & Memory Concepts</a></li>
+<li><a href="#lua-programming-language">🐍 Lua Programming Language</a></li>
+<li><a href="#advanced-attack-tools">🔧 Advanced Attack Tools</a></li>
+<li><a href="#mobile-forensics">📱 Mobile Forensics</a></li>
+<li><a href="#network-forensics">🌐 Network Forensics</a></li>
+<li><a href="#enterprise-security">🏢 Enterprise Security</a></li>
+<li><a href="#soc-operations">🎯 SOC Operations</a></li>
+<li><a href="#dfir-interview-preparation">🔍 DFIR Interview Preparation</a></li>
+<li><a href="#additional-resources">📚 Additional Resources</a></li>
 </ul>
 <hr>
 <h2>📘 Basic Concepts</h2>
