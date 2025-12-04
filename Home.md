@@ -4,32 +4,38 @@
 <p>A comprehensive wiki-style reference guide covering <strong>Digital Forensics (DF)</strong>, <strong>Cyber Forensics (CF)</strong>, and essential cybersecurity concepts with detailed explanations, examples, and practical applications.</p>
 <h2>📋 Table of Contents</h2>
 <ul>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-basic-concepts">📘 Basic Concepts</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-chain-of-custody-coc">🔗 Chain of Custody (CoC)</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-security-vs-privacy">🛡️ Security vs Privacy</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-threat-types--attack-vectors">🎭 Threat Types &amp; Attack Vectors</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-forensics-tools--techniques">🛠️ Forensics Tools &amp; Techniques</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-malware-analysis">🦠 Malware Analysis</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-data-acquisition">💾 Data Acquisition</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-forensic-lifecycle">🔄 Forensic Lifecycle</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-stride-framework">🚨 STRIDE Framework</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-essential-tools-list">🧰 Essential Tools List</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-windows-security--authentication">🖥️ Windows Security &amp; Authentication</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-anti-forensics-techniques">🕵️ Anti-Forensics Techniques</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-email-headers">📧 Email Headers</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-linux-file-systems">💾 Linux File Systems</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-windows-registry--forensics-artifacts">🗂️ Windows Registry &amp; Forensics Artifacts</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-cmd-vs-powershell">💻 CMD vs PowerShell</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-windows-activity-monitoring">📊 Windows Activity Monitoring</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-system-internals--memory-concepts">💻 System Internals &amp; Memory Concepts</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-lua-programming-language">🐍 Lua Programming Language</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-advanced-attack-tools">🔧 Advanced Attack Tools</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-mobile-forensics">📱 Mobile Forensics</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-network-forensics">🌐 Network Forensics</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-enterprise-security">🏢 Enterprise Security</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-soc-operations">🎯 SOC Operations</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-dfir-interview-preparation">🔍 DFIR Interview Preparation</a></li>
-<li><a href="https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-additional-resources">📚 Additional Resources</a></li>
+# 🔍 Digital Forensics & Cybersecurity Wiki
+
+A comprehensive wiki-style reference guide covering **Digital Forensics (DF)**, **Cyber Forensics (CF)**, and essential cybersecurity concepts with detailed explanations, examples, and practical applications.
+
+## 📋 Table of Contents
+
+* [📘 Basic Concepts](#-basic-concepts)
+* [🔗 Chain of Custody (CoC)](#-chain-of-custody-coc)
+* [🛡️ Security vs Privacy](#️-security-vs-privacy)
+* [🎭 Threat Types & Attack Vectors](#-threat-types--attack-vectors)
+* [🛠️ Forensics Tools & Techniques](#️-forensics-tools--techniques)
+* [🦠 Malware Analysis](#-malware-analysis)
+* [💾 Data Acquisition](#-data-acquisition)
+* [🔄 Forensic Lifecycle](#-forensic-lifecycle)
+* [🚨 STRIDE Framework](#-stride-framework)
+* [🧰 Essential Tools List](#-essential-tools-list)
+* [🖥️ Windows Security & Authentication](#️-windows-security--authentication)
+* [🕵️ Anti-Forensics Techniques](#️-anti-forensics-techniques)
+* [📧 Email Headers](#-email-headers)
+* [💾 Linux File Systems](#-linux-file-systems)
+* [🗂️ Windows Registry & Forensics Artifacts](#️-windows-registry--forensics-artifacts)
+* [💻 CMD vs PowerShell](#-cmd-vs-powershell)
+* [📊 Windows Activity Monitoring](#-windows-activity-monitoring)
+* [💻 System Internals & Memory Concepts](#-system-internals--memory-concepts)
+* [🐍 Lua Programming Language](#-lua-programming-language)
+* [🔧 Advanced Attack Tools](#-advanced-attack-tools)
+* [📱 Mobile Forensics](#-mobile-forensics)
+* [🌐 Network Forensics](#-network-forensics)
+* [🏢 Enterprise Security](#-enterprise-security)
+* [🎯 SOC Operations](#-soc-operations)
+* [🔍 DFIR Interview Preparation](#-dfir-interview-preparation)
+* [📚 Additional Resources](#-additional-resources)
 </ul>
 <hr>
 <h2>📘 Basic Concepts</h2>
@@ -331,32 +337,32 @@ A comprehensive wiki-style reference guide covering **Digital Forensics (DF)**, 
 
 ## 📋 Table of Contents
 
-* [[📘 Basic Concepts](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-basic-concepts)](#-basic-concepts)
-* [[🔗 Chain of Custody (CoC)](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-chain-of-custody-coc)](#-chain-of-custody-coc)
-* [[🛡️ Security vs Privacy](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-security-vs-privacy)](#️-security-vs-privacy)
-* [[🎭 Threat Types & Attack Vectors](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-threat-types--attack-vectors)](#-threat-types--attack-vectors)
-* [[🛠️ Forensics Tools & Techniques](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-forensics-tools--techniques)](#️-forensics-tools--techniques)
-* [[🦠 Malware Analysis](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-malware-analysis)](#-malware-analysis)
-* [[💾 Data Acquisition](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-data-acquisition)](#-data-acquisition)
-* [[🔄 Forensic Lifecycle](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-forensic-lifecycle)](#-forensic-lifecycle)
-* [[🚨 STRIDE Framework](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-stride-framework)](#-stride-framework)
-* [[🧰 Essential Tools List](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-essential-tools-list)](#-essential-tools-list)
-* [[🖥️ Windows Security & Authentication](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-windows-security--authentication)](#️-windows-security--authentication)
-* [[🕵️ Anti-Forensics Techniques](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-anti-forensics-techniques)](#-anti-forensics-techniques)
-* [[📧 Email Headers](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-email-headers)](#-email-headers)
-* [[💾 Linux File Systems](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-linux-file-systems)](#-linux-file-systems)
-* [[🗂️ Windows Registry & Forensics Artifacts](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#%EF%B8%8F-windows-registry--forensics-artifacts)](#️-windows-registry--forensics-artifacts)
-* [[💻 CMD vs PowerShell](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-cmd-vs-powershell)](#-cmd-vs-powershell)
-* [[📊 Windows Activity Monitoring](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-windows-activity-monitoring)](#-windows-activity-monitoring)
-* [[💻 System Internals & Memory Concepts](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-system-internals--memory-concepts)](#-system-internals--memory-concepts)
-* [[🐍 Lua Programming Language](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-lua-programming-language)](#-lua-programming-language)
-* [[🔧 Advanced Attack Tools](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-advanced-attack-tools)](#-advanced-attack-tools)
-* [[📱 Mobile Forensics](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-mobile-forensics)](#-mobile-forensics)
-* [[🌐 Network Forensics](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-network-forensics)](#-network-forensics)
-* [[🏢 Enterprise Security](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-enterprise-security)](#-enterprise-security)
-* [[🎯 SOC Operations](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-soc-operations)](#-soc-operations)
-* [[🔍 DFIR Interview Preparation](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-dfir-interview-preparation)](#-dfir-interview-preparation)
-* [[📚 Additional Resources](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#-additional-resources)](#-additional-resources)
+* [[📘 Basic Concepts](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#basic-concepts)](#basic-concepts)
+* [[🔗 Chain of Custody (CoC)](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#chain-of-custody-coc)](#chain-of-custody-coc)
+* [[🛡️ Security vs Privacy](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#security-vs-privacy)](#security-vs-privacy)
+* [[🎭 Threat Types & Attack Vectors](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#threat-types--attack-vectors)](#threat-types--attack-vectors)
+* [[🛠️ Forensics Tools & Techniques](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#forensics-tools--techniques)](#forensics-tools--techniques)
+* [[🦠 Malware Analysis](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#malware-analysis)](#malware-analysis)
+* [[💾 Data Acquisition](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#data-acquisition)](#data-acquisition)
+* [[🔄 Forensic Lifecycle](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#forensic-lifecycle)](#forensic-lifecycle)
+* [[🚨 STRIDE Framework](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#stride-framework)](#stride-framework)
+* [[🧰 Essential Tools List](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#essential-tools-list)](#essential-tools-list)
+* [[🖥️ Windows Security & Authentication](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#windows-security--authentication)](#windows-security--authentication)
+* [[🕵️ Anti-Forensics Techniques](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#anti-forensics-techniques)](#anti-forensics-techniques)
+* [[📧 Email Headers](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#email-headers)](#email-headers)
+* [[💾 Linux File Systems](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#linux-file-systems)](#linux-file-systems)
+* [[🗂️ Windows Registry & Forensics Artifacts](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#windows-registry--forensics-artifacts)](#windows-registry--forensics-artifacts)
+* [[💻 CMD vs PowerShell](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#cmd-vs-powershell)](#cmd-vs-powershell)
+* [[📊 Windows Activity Monitoring](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#windows-activity-monitoring)](#windows-activity-monitoring)
+* [[💻 System Internals & Memory Concepts](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#system-internals--memory-concepts)](#system-internals--memory-concepts)
+* [[🐍 Lua Programming Language](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#lua-programming-language)](#lua-programming-language)
+* [[🔧 Advanced Attack Tools](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#advanced-attack-tools)](#advanced-attack-tools)
+* [[📱 Mobile Forensics](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#mobile-forensics)](#mobile-forensics)
+* [[🌐 Network Forensics](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#network-forensics)](#network-forensics)
+* [[🏢 Enterprise Security](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#enterprise-security)](#enterprise-security)
+* [[🎯 SOC Operations](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#soc-operations)](#soc-operations)
+* [[🔍 DFIR Interview Preparation](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#dfir-interview-preparation)](#dfir-interview-preparation)
+* [[📚 Additional Resources](https://claude.ai/chat/e4a46ff7-6539-4d7d-b015-ac3a31eb446d#additional-resources)](#additional-resources)
 
 ---
 
